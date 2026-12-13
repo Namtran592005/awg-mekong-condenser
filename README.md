@@ -188,3 +188,13 @@ quạt, quạt hút 120 mm, phin sấy + mao dẫn, khay inox 304, bơm màng + 
 lõi khoáng + bồn 10 L, ESP32 + cảm biến, vỏ máy, bộ bảo vệ nhiệt... Xem
 [`bom/bom.csv`](bom/bom.csv) - tổng ~5,24 triệu VND (tùy chọn điện mặt trời 800 Wp
 + pin LiFePO4: +11,5 triệu VND).
+
+## Giấy phép
+
+Phát hành theo **GNU General Public License v3.0** (GPL-3.0-or-later) - xem
+[LICENSE](LICENSE). Copyright (C) 2026 Namtran592005.
+
+GPL là giấy phép copyleft: ai sửa đổi và phân phối lại bản dựa trên dự án này cũng
+phải mở mã nguồn. Nếu muốn thư viện được dùng chung với phần mềm độc quyền, có thể
+đổi sang GNU LGPL-3.0; nếu triển khai qua mạng, GNU AGPL-3.0 phù hợp hơn - chỉ cần
+thay tệp LICENSE và dòng này.
