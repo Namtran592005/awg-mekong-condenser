@@ -132,6 +132,14 @@ Toàn bộ bằng Python thuần (không cần thư viện ngoài), ghép nối 
 > năng suất/điện năng trước khi sản xuất. Nước ngưng cần hậu xử lý
 > (UV-C + carbon + khoáng) và kiểm nghiệm theo QCVN 01:2009/BYT.
 
+## Triển khai thực tế
+
+Mô hình triển khai phân tán nhỏ cho trường học, bệnh viện, cơ quan văn phòng và
+các điểm chợ ở ĐBSCL - với **điện mặt trời là nguồn ưu tiên** (pin chỉ dự phòng
+ban đêm, bồn nước là bộ đệm năng lượng rẻ nhất): quy mô 300 L/ngày, chi phí năng
+lượng, so sánh với RO/nước bình, bảo trì và khuyến nghị - xem
+[Triển khai thực tế](docs/05_trien_khai_thuc_te.md).
+
 ## Cấu trúc dự án
 
 ```
@@ -140,7 +148,8 @@ awg-mekong-condenser/
 │  ├─ 01_muc_tieu_va_yeu_cau.md
 │  ├─ 02_moi_truong_khi_hau.md      khí hậu + thành phần không khí ĐBSCL
 │  ├─ 03_tinh_toan_nhiet_dong.md    công thức + kết quả mô phỏng
-│  └─ 04_thiet_ke_bo_ngung_tu.md    thiết kế chi tiết + an toàn
+│  ├─ 04_thiet_ke_bo_ngung_tu.md    thiết kế chi tiết + an toàn
+│  └─ 05_trien_khai_thuc_te.md      triển khai thực tế, ưu tiên điện mặt trời
 ├─ sim/                   mô phỏng + test (Python chuẩn)
 │  ├─ psychro.py, coil1d.py, fan.py, compressor.py, system.py
 │  ├─ controller.py, climate_year.py, run_system.py, run_all.py
