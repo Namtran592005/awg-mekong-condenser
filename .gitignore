@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# CAD: lưới STL lớn (tái tạo bằng: cad run condenser_awg.py)
+cad/out/*.stl
+
+# công cụ text-to-cad là repo riêng, không commit vào dự án này
+cad/text-to-cad/
+
+# thư mục tạm
+tmp/

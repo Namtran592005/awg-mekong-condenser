@@ -1,0 +1,24 @@
+TT,Linh kiện,SL,Thông số kỹ thuật,Đơn giá (VND),Thành tiền (VND),Ghi chú
+1,Máy nén kín R134a high-temp,1,"Thể tích quét 6-8 cm³, 800 W lạnh tại 6/42 °C, ngưng tụ ≤ 75 °C",1200000,1200000,"Loại chịu nhiệt môi trường 60 °C"
+2,Dàn lạnh ống đồng - cánh nhôm,1,"200×150×110 mm, ≥ 3 m², cánh hydrophilic, 8 hàng",650000,650000,"Bộ phận ngưng tụ chính"
+3,Bộ tiền làm lạnh tấm nhôm,1,"200×150×60 mm, ~2 m², ε ≈ 0,5",450000,450000,"Thu hồi nhiệt khí thải"
+4,Dàn nóng + quạt 92 mm,1,"Ống-cánh, quạt 12 V DC",350000,350000,"Thải nhiệt máy nén"
+5,Quạt axial 120 mm,1,"12 V DC, 50 m³/h @ 60 Pa, ~3 W",120000,120000,"Quạt hút khí"
+6,Phin sấy + mao dẫn,1,"Ø 0,8 mm × 1,5 m",120000,120000,
+7,Khay hứng nước inox 304,1,"230×180 mm, dốc 12 mm, lỗ thoát Ø13",150000,150000,"Gia công tấm gấp"
+8,Bơm màng + lọc 5 µm + carbon block,1,"12 V DC, 1 L/phút",300000,300000,
+9,Đèn UV-C 11 W + nguồn,1,"253,7 nm, khóa liên động",250000,250000,"Diệt khuẩn nước"
+10,Lõi khoáng + bồn 10 L inox + vòi,1,"Calcite + Mg, inox 304",330000,330000,
+11,Điều khiển ESP32 + SHT31 + cảm biến mức,1,"WiFi, relay máy nén",250000,250000,
+12,Vỏ máy + khung,1,"Inox 304 / ABS, 450×320×300 mm",600000,600000,
+13,Ống đồng + cách nhiệt + phụ kiện hàn,1,"Ø 6,35; 9,52; 12,7 mm",200000,200000,
+14,Lọc khí G4 + carbon hoạt tính,2,"Tấm rửa được + 5 mm carbon",60000,120000,"Thay 2 tuần/lần"
+15,Bộ bảo vệ nhiệt,1,"Thermostat 78 °C + cầu chì nhiệt 90 °C + PTC + công tắc áp cao",150000,150000,"Bắt buộc cho dải đến 60 °C"
+,,,,,TỔNG CƠ BẢN,5240000,
+,,,,,,,
+A,Tùy chọn điện mặt trời,,,,,,
+A1,Tấm pin mặt trời,4,"± 200 Wp, mono",875000,3500000,"Tổng 800 Wp"
+A2,Bộ MPPT 24 V,1,"30 A",1200000,1200000,
+A3,Pin LiFePO4 24 V,1,"100 Ah (2,56 kWh)",6000000,6000000,"Chạy 8-10 giờ/ngày không nắng"
+A4,Inverter 24 VDC-220 VAC,1,"500 W",800000,800000,
+,,,,,TỔNG CÓ ĐIỆN MẶT TRỜI,16740000,

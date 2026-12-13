@@ -1,0 +1,16 @@
+{
+  "dieu_kien": "30 °C, 85 % RH (đại diện ĐBSCL mùa mưa)",
+  "do_am_rieng_kg_kg": 0.0229,
+  "diem_suong_c": 27.2,
+  "khoi_luong_mol_g_mol": 28.579,
+  "thanh_phan_mol_phan_tram": {
+    "N2": 75.3108,
+    "O2": 20.2021,
+    "Ar": 0.9008,
+    "CO2": 0.0405,
+    "Ne": 0.0017,
+    "He": 0.0005,
+    "CH4": 0.0002,
+    "H2O": 3.5516
+  }
+}
