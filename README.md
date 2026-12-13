@@ -50,6 +50,14 @@ vòng môi chất: máy nén -> dàn nóng -> mao dẫn -> dàn lạnh
 
 ![Dàn ngưng tụ - nhìn chính diện](cad/out/core_front.png)
 
+### GIF xoay - từ ngoài vào trong
+
+![Xoay mô hình và tắt từng lớp](cad/out/assembly_turntable.gif)
+
+*Mô hình xoay 360° trong khi các lớp được gỡ dần: vỏ kín → ống hút khí → khay
+nước + tách sương → bộ tiền làm lạnh → dàn ngưng tụ bên trong.* GIF được render
+bằng renderer phần mềm riêng từ STL từng cụm (`tools/make_gif.py`).
+
 ### Bản vẽ kỹ thuật
 
 - [Bản vẽ A3 2 tờ (PDF)](cad/PDF/condenser_module_drawing.pdf) - tờ 1: cụm kín nhìn
@@ -145,7 +153,9 @@ awg-mekong-condenser/
 │  ├─ openscad/           bản phác thảo tham số đầu
 │  ├─ python/             text-to-CAD Python đầu tiên (STL)
 │  ├─ PDF/                bản vẽ kỹ thuật xuất ra
-│  └─ out/                STEP/GLB/PNG + STL
+│  └─ out/                STEP/GLB/PNG/GIF + STL
+├─ tools/
+│  └─ make_gif.py         renderer phần mềm: GIF xoay + tắt lớp từ STL
 └─ bom/bom.csv            danh mục vật tư + giá
 ```
 
